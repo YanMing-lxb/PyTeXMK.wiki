@@ -1,15 +1,21 @@
-## Windows 使用 make
+# Windows 使用 make
 
-在 Windows 中使用 make 需要用 MinGW-w64，但是 MinGW-w64 没有打包好的程序，一般附加在其他软件中，如 Strawberry 中。首先在 CMD 终端中查找是否存在 MinGW-w64，输入以下命令：
+在 Windows 中使用 make，推荐直接通过包管理器一键安装：
 
-```cmd
-where mingw32-make.exe
+- 使用 Scoop：
+
+```
+scoop install make
 ```
 
-结果显示示例：
+- 使用 Winget：
 
-```cmd
-C:\Applications\Strawberry\c\bin\mingw32-make.exe
+```
+winget install ezwinports.make
 ```
 
-然后将 `mingw32-make.exe` 文件复制一份，然后重命名为 `make.exe` 方便在 CMD 中使用 make。
+安装完成后，可以在 CMD 终端执行下面命令验证是否安装成功：
+
+```
+make -v
+```
